@@ -1,0 +1,9 @@
+Dual-Flow
+Copyright 2025 Yixiao Chen, Shikun Sun, Jianshu Li, Ruoyu Li, Zhe Li, Junliang Xing
+
+This product includes software developed by The HuggingFace Inc. team.
+Portions of the code in train.py are based on or derived from the 
+Diffusers library (https://github.com/huggingface/diffusers), 
+which is licensed under the Apache License 2.0.
+
+Copyright 2024 The HuggingFace Inc. team. All rights reserved.
