@@ -24,7 +24,7 @@ def load_robust_model(model_name):
     elif model_name == 'res50_augmix':
         model_t = torchvision.models.resnet50(pretrained=False)
         model_t = torch.nn.DataParallel(model_t).cuda() # To use res50_augmix, see https://github.com/google-research/augmix to download the weights
-        state_dict = torch.load("replace_weight_path_here")["state_dict"]
+        state_dict = torch.load("replace_weight_path_here", weights_only=False)["state_dict"]
         model_t.load_state_dict(state_dict)
     elif model_name == 'adv_incv3':
         model_t = timm.create_model('adv_inception_v3', pretrained=True)
