@@ -1,3 +1,5 @@
+
+
 <div align ="center">
 <h1> Dual-Flow </h1>
 <h3> Transferable Multi-Target, Instance-Agnostic Attacks via In-the-wild Cascading Flow Optimization </h3>
@@ -40,6 +42,8 @@ Download datasets:
 Training set: [ImageNet](https://image-net.org/)
 
 Validation set: [ImageNet NeurIPS validation set](https://www.kaggle.com/c/nips-2017-non-targeted-adversarial-attack)
+
+You also need `imagenet_class_index.json` in the working directory.
 
 The `$DATASET_DIR` should be organized as follows:
 
